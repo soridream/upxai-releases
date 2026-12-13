@@ -5,7 +5,7 @@
 
 ## 내려받기
 
-[Releases](https://github.com/soridream/upxai-releases/releases/latest)의 최신 버전에서 받습니다.
+[Releases](https://github.com/upxai-kr/upxai-releases/releases/latest)의 최신 버전에서 받습니다.
 
 | 파일 | 내용 |
 | --- | --- |
@@ -13,7 +13,7 @@
 | `UPxAI-버전.apk` | 갤럭시(안드로이드) 폰 앱 |
 | `manifest.json` | 버전표(지문·바뀐 내용). 설치된 프로그램이 서명을 확인한 뒤 '새 버전 있음'을 알립니다 |
 
-설치 방법은 안내 사이트의 설치 안내를 보세요.
+설치 방법은 안내 사이트 [www.upxai.co.kr](https://www.upxai.co.kr/install.html)의 설치 안내를 보세요.
 
 ## 받은 파일이 진짜인지
 
